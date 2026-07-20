@@ -1,3 +1,5 @@
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+
 plugins {
     kotlin("multiplatform") version "2.4.10"
     id("com.android.kotlin.multiplatform.library") version "9.3.0"
@@ -9,6 +11,8 @@ group = "dev.softikk.acksy-entities"
 version = "1.0.0"
 
 kotlin {
+    jvmToolchain(25)
+
     android {
         namespace = "dev.softikk.acksy.entities"
         compileSdk = 35
