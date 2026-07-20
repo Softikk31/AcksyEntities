@@ -1,5 +1,3 @@
-import org.jetbrains.kotlin.gradle.dsl.JvmTarget
-
 plugins {
     kotlin("multiplatform") version "2.4.10"
     id("com.android.kotlin.multiplatform.library") version "9.3.0"
